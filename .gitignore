@@ -1,0 +1,15 @@
+# Paper / LaTeX manuscript directory (kept local, not pushed)
+paper/
+
+# Python caches & bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+
+# Jupyter & editor artifacts
+.ipynb_checkpoints/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
